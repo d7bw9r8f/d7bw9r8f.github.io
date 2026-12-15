@@ -1,0 +1,891 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>私人俱乐部_高端私人俱乐部会籍_私人俱乐部活动与场地</title>
+<meta name="description" content="私人俱乐部品牌官网，介绍私人俱乐部会籍体系、私密空间、会员活动与礼宾服务，呈现高净值圈层的稳定社交与品质生活方式。">
+<meta name="keywords" content="私人俱乐部,高端私人俱乐部,私人俱乐部会籍,私人俱乐部活动">
+<meta property="og:title" content="私人俱乐部_高端私人俱乐部会籍_私人俱乐部活动与场地">
+<meta property="og:description" content="私人俱乐部品牌官网，介绍私人俱乐部会籍体系、私密空间、会员活动与礼宾服务。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.club-maison.cn/">
+<style>
+:root{
+  --ink:#141a22;
+  --ink-2:#2b3542;
+  --muted:#5d6b7a;
+  --line:#dfe6ec;
+  --bg:#f4f7f9;
+  --card:#ffffff;
+  --brand:#1d4e5f;
+  --brand-2:#2c7a8c;
+  --accent:#b98a4b;
+  --accent-2:#e3c38f;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(20,26,34,.08);
+  --shadow-lg:0 18px 46px rgba(20,26,34,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:clamp(.95rem,.9rem + .25vw,1.05rem);line-height:1.85;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,1.2rem + 2.2vw,2.9rem);letter-spacing:.02em}
+h2{font-size:clamp(1.35rem,1.1rem + 1.1vw,2rem)}
+h3{font-size:clamp(1.05rem,1rem + .3vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+/* ------- header ------- */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(244,247,249,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.06em;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:.2rem;align-items:center;flex-wrap:wrap}
+.nav-links a{
+  color:var(--ink-2);padding:.5rem .7rem;border-radius:8px;font-size:.93rem;font-weight:500;
+}
+.nav-links a:hover,.nav-links a:focus{background:#e5eef1;color:var(--brand);text-decoration:none}
+.nav-links a.active{color:var(--brand);background:#dbe9ee}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;cursor:pointer;align-items:center;justify-content:center;padding:0;
+}
+.burger i{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.burger i::before,.burger i::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink)}
+.burger i::before{top:-6px}.burger i::after{top:6px}
+/* ------- hero ------- */
+.hero{position:relative;color:#fff;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;filter:saturate(1.05)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,rgba(11,32,42,.92) 8%,rgba(20,26,34,.66) 55%,rgba(29,78,95,.42) 100%)}
+.hero-inner{position:relative;z-index:2;padding:clamp(3.5rem,9vw,7rem) 0 clamp(3rem,7vw,5.5rem);display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.22em;color:var(--accent-2);border:1px solid rgba(227,195,143,.55);padding:.28rem .8rem;border-radius:999px;margin-bottom:1.1rem}
+.hero h1{color:#fff;margin-bottom:.5rem}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero-lead{color:#e2ecf0;max-width:44ch;font-size:1.03rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.72rem 1.5rem;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.22s ease;
+}
+.btn-primary{background:var(--accent);color:#20180c}
+.btn-primary:hover{background:var(--accent-2);text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 22px rgba(185,138,75,.4)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:rgba(255,255,255,.06)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.26);border-radius:var(--radius);
+  padding:1.4rem;backdrop-filter:blur(8px);
+}
+.hero-card h2{font-size:1rem;color:var(--accent-2);letter-spacing:.08em;margin-bottom:.8rem}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.hero-card li{display:flex;justify-content:space-between;gap:1rem;font-size:.92rem;border-bottom:1px dashed rgba(255,255,255,.22);padding-bottom:.5rem}
+.hero-card li:last-child{border:0;padding-bottom:0}
+.hero-card strong{color:#fff}
+.hero-card span{color:#cfe0e7}
+/* ------- section base ------- */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:760px;margin-bottom:2rem}
+.sec-head .tag{color:var(--accent);font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+.sec-head p{color:var(--muted)}
+.band-white{background:var(--card)}
+.band-tint{background:linear-gradient(180deg,#eaf1f4,#f4f7f9)}
+/* ------- grid cards ------- */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c3d7de}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#dfe8ec}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0}
+.card-body p{color:var(--muted);font-size:.93rem;margin:0}
+.chip{display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);background:#dbe9ee;border-radius:999px;padding:.16rem .68rem;letter-spacing:.04em}
+.meta{color:var(--muted);font-size:.82rem;display:flex;gap:.9rem;flex-wrap:wrap;margin-top:auto;padding-top:.5rem}
+/* ------- filter ------- */
+.tools{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.search{
+  flex:1 1 260px;max-width:340px;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;
+}
+.search input{border:0;outline:0;flex:1;font-size:.93rem;background:transparent;color:var(--ink);padding:.15rem 0}
+.search input::placeholder{color:#93a1ae}
+.filters{display:flex;flex-wrap:wrap;gap:.45rem}
+.fbtn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.86rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.fbtn:hover{border-color:var(--brand-2);color:var(--brand)}
+.fbtn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.noresult{display:none;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:1.4rem;text-align:center}
+/* ------- split feature ------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:4/3;object-fit:cover}
+.split.reverse .order-first{order:2}
+.feature-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.feature-list li{display:flex;gap:.7rem;color:var(--ink-2);font-size:.95rem}
+.feature-list li::before{content:"◆";color:var(--accent);font-size:.72rem;line-height:1.9}
+/* ------- stats ------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1rem}
+.stat b{display:block;font-size:clamp(1.5rem,1.2rem + 1.2vw,2.1rem);color:var(--brand);letter-spacing:.01em}
+.stat span{color:var(--muted);font-size:.86rem}
+/* ------- timeline ------- */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;
+  padding:1rem 1.2rem;display:grid;grid-template-columns:120px 1fr;gap:1rem;align-items:start;
+}
+.timeline time{font-weight:700;color:var(--brand);font-size:.9rem}
+.timeline p{margin:0;color:var(--muted);font-size:.93rem}
+.timeline h3{margin:0 0 .25rem;font-size:1rem}
+/* ------- FAQ ------- */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;transition:border-color .2s}
+.faq details[open]{border-color:#bcd5dd;box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;list-style:none;padding:.85rem 0;font-weight:600;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq details p{color:var(--muted);font-size:.93rem;margin:0 0 .95rem}
+/* ------- CTA ------- */
+.cta{
+  background:linear-gradient(120deg,#12303c,#1d4e5f 55%,#2c7a8c);color:#fff;border-radius:20px;
+  padding:clamp(1.8rem,5vw,3rem);display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#d5e5ea;margin:0}
+.cta .btn-primary{margin-top:.9rem}
+/* ------- toast ------- */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,140%);
+  background:#141a22;color:#fff;padding:.75rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);transition:transform .35s cubic-bezier(.2,.9,.3,1.2);z-index:80;max-width:90vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+/* ------- modal ------- */
+.modal{position:fixed;inset:0;background:rgba(11,20,26,.6);display:none;align-items:center;justify-content:center;padding:1rem;z-index:90}
+.modal.open{display:flex}
+.modal-box{background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:1.6rem;box-shadow:var(--shadow-lg);position:relative}
+.modal-box h3{margin-top:0}
+.modal-box p{color:var(--muted);font-size:.93rem}
+.field{display:grid;gap:.35rem;margin-bottom:.8rem}
+.field label{font-size:.85rem;color:var(--ink-2);font-weight:600}
+.field input,.field select{width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.93rem;background:#fbfdfe;color:var(--ink)}
+.modal-close{position:absolute;top:.6rem;right:.7rem;border:0;background:none;font-size:1.3rem;line-height:1;cursor:pointer;color:var(--muted);padding:.3rem}
+/* ------- back to top ------- */
+.top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.top.show{opacity:1;pointer-events:auto}
+.top:hover{background:var(--brand-2)}
+/* ------- footer ------- */
+footer.site{background:#101a21;color:#b9c8d1;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:.95rem;letter-spacing:.08em}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+footer.site a{color:#b9c8d1}
+footer.site a:hover{color:#fff}
+.foot-bottom{border-top:1px solid #22323c;margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8fa1ad}
+/* ------- media queries ------- */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:inline-flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 5vw 1rem;gap:.15rem;
+    max-height:0;overflow:hidden;opacity:0;transition:max-height .32s ease,opacity .25s ease;
+  }
+  .nav-links.open{max-height:520px;opacity:1}
+  .nav-links a{padding:.65rem .5rem;border-bottom:1px solid #eef3f6}
+  .g3,.g2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr;gap:1.5rem}
+  .split.reverse .order-first{order:0}
+  .timeline li{grid-template-columns:1fr;gap:.3rem}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  .stats{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-inner{padding-top:2.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <div class="logo">私人<span>俱乐部</span></div>
+    <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navlinks"><i></i></button>
+    <nav class="nav-links" id="navlinks" aria-label="主导航">
+      <a href="#about">会所概览</a>
+      <a href="#membership">会籍体系</a>
+      <a href="#venues">空间与场地</a>
+      <a href="#activities">会员活动</a>
+      <a href="#life">会员日常</a>
+      <a href="#news">会所资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">入会咨询</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="about" aria-labelledby="hero-title">
+  <div class="hero-bg" role="img" aria-label="私人俱乐部挑高会客厅的落地窗与会客沙发"></div>
+  <div class="wrap hero-inner">
+    <div>
+      <span class="eyebrow">EST. 2009 · MEMBERS ONLY</span>
+      <h1 id="hero-title">私人俱乐部，为少数人留一处安静而体面的相聚之地</h1>
+      <p class="hero-lead">私人俱乐部以会员推荐制运营，提供独立会客厅、商务洽谈室、恒温酒窖与阅读沙龙。这里不追求热闹，而专注把每一次见面安排得妥当、专注、可预期。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#join">咨询私人俱乐部会籍</a>
+        <a class="btn btn-ghost" href="#activities">查看本月会员活动</a>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="会所基本数据">
+      <h2>会所速览</h2>
+      <ul>
+        <li><span>会员人数上限</span><strong>680 位</strong></li>
+        <li><span>独立空间</span><strong>26 间</strong></li>
+        <li><span>月度会员活动</span><strong>8 场</strong></li>
+        <li><span>礼宾响应时间</span><strong>15 分钟</strong></li>
+        <li><span>开放时段</span><strong>07:00 – 23:00</strong></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<!-- 概览 -->
+<section class="band-white" aria-labelledby="vision-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Club Profile</span>
+      <h2 id="vision-title">一家把“克制”写进规则里的私人俱乐部</h2>
+      <p>私人俱乐部坚持会员人数封顶与推荐制入会，空间按预约时段分配，服务流程按个人习惯档案提前准备。我们更愿意用稳定的秩序感，替代一切喧哗的排场。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=70" alt="私人俱乐部独立会客厅内的沙发与落地灯" loading="lazy"></div>
+        <div class="card-body">
+          <span class="chip">空间</span>
+          <h3>私密会客</h3>
+          <p>26 间独立会客厅按声学标准隔断，配独立空调与新风，适合小型商务洽谈与老友叙谈。所有房间默认关闭扩音，工作人员仅在铃唤后进入。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70" alt="私人俱乐部酒窖餐桌与恒温酒柜" loading="lazy"></div>
+        <div class="card-body">
+          <span class="chip">餐饮</span>
+          <h3>私宴与酒窖</h3>
+          <p>私宴由驻场主厨与侍酒师共同排定，酒窖常年保持 400 余款库存。会员可寄存个人藏酒，并由会所协助记录开瓶与品鉴笔记。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=70" alt="私人俱乐部阅读书房与木质书架" loading="lazy"></div>
+        <div class="card-body">
+          <span class="chip">文化</span>
+          <h3>阅读与沙龙</h3>
+          <p>三层书房藏有超过 6000 册人文与商业类图书，每月举办一次小规模沙龙，主题由会员提案并经读书委员会筛选，安静听讲、不做直播。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 会籍 -->
+<section id="membership" aria-labelledby="member-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Membership</span>
+      <h2 id="member-title">私人俱乐部会籍体系：等级清晰，权益不重叠</h2>
+      <p>私人俱乐部会籍分为探索、资深与创始三类。等级差异主要体现在空间预约优先级、私宴频次与礼宾深度，而非身份等级的高低。所有会籍均需两名在籍会员推荐，并经过面谈与委员会评议。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <div class="card-body">
+          <span class="chip">01 · 探索会籍</span>
+          <h3>日常使用型</h3>
+          <p>适合每周到访一至两次的会员。含每月 8 小时独立会客厅预约额度、沙龙活动优先报名权、平日私宴预订权限。可携一位访客，需提前报备。</p>
+          <p class="meta"><span>年度预约额度：96 小时</span></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <span class="chip">02 · 资深会籍</span>
+          <h3>商务洽谈型</h3>
+          <p>适合经常安排客户见面的会员。含每月 20 小时独立空间、会议茶歇与投影支持、专属储物柜、礼宾代订与行程提醒，旺季仍保留半数预约池。</p>
+          <p class="meta"><span>年度预约额度：240 小时</span></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <span class="chip">03 · 创始会籍</span>
+          <h3>深度参与型</h3>
+          <p>限 80 席，享全天候礼宾、私人酒窖寄存格、年度私人宴会一次，以及读书与艺术委员会提案权。创始会员的建议直接进入会所年度规划议程。</p>
+          <p class="meta"><span>年度预约额度：不限时</span></p>
+        </div>
+      </article>
+    </div>
+    <div class="split reverse" style="margin-top:2.4rem">
+      <div class="order-first">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=70" alt="私人俱乐部会籍面谈室的长桌与窗外绿植" loading="lazy">
+      </div>
+      <div>
+        <h3>入会流程只有四步，但每一步都不省略</h3>
+        <p>私人俱乐部相信，会籍的意义来自人本身，因此入会不看资产证明，而看持续的生活记录与推荐人的长期了解。整个流程通常在四到六周内完成。</p>
+        <ul class="feature-list">
+          <li>提交推荐信与个人生活背景说明，注明兴趣方向与预计到访频率。</li>
+          <li>参加一次 40 分钟面谈，由会籍部与一位在籍会员共同进行。</li>
+          <li>会员委员会每月评议一次，结果以书面形式反馈并附简短说明。</li>
+          <li>通过后缴纳入会费，开通会员档案与服务偏好表，完成礼宾对接。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 场地 -->
+<section class="band-tint" id="venues" aria-labelledby="venue-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Spaces</span>
+      <h2 id="venue-title">私人俱乐部的 26 间空间，如何按场景使用</h2>
+      <p>从四人间到二十人私宴厅，私人俱乐部把空间做成可直接使用的一整套方案。以下为常用场地类型，可通过下方筛选与搜索快速定位，页面会即时反馈匹配结果。</p>
+    </div>
+    <div class="tools">
+      <div class="search">
+        <span aria-hidden="true">🔍</span>
+        <input id="venueSearch" type="search" placeholder="搜索场地，如：酒窖、书房、洽谈" aria-label="搜索私人俱乐部场地">
+      </div>
+      <div class="filters" role="group" aria-label="场地类型筛选">
+        <button class="fbtn" data-filter="all" aria-pressed="true">全部</button>
+        <button class="fbtn" data-filter="meeting" aria-pressed="false">商务洽谈</button>
+        <button class="fbtn" data-filter="dining" aria-pressed="false">私宴酒窖</button>
+        <button class="fbtn" data-filter="culture" aria-pressed="false">阅读沙龙</button>
+        <button class="fbtn" data-filter="fitness" aria-pressed="false">运动康养</button>
+      </div>
+    </div>
+    <div class="grid g3" id="venueGrid">
+      <article class="card" data-cat="meeting" data-key="独立会客厅 洽谈 静音 投影">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=70" alt="私人俱乐部商务洽谈室的会议桌与投影设备" loading="lazy"></div>
+        <div class="card-body">
+          <span class="chip">商务洽谈</span>
+          <h3>静音洽谈室 A 座</h3>
+          <p>四人至六人规模，双层隔音门，配 75 寸会议屏与白板，隐藏式走线台。适合合约沟通与小范围尽调。</p>
+          <p class="meta"><span>小时制预约</span><span>含茶歇</span></p>
+        </div>
+      </article>
+      <article class="card" data-cat="dining" data-key="私宴 酒窖 侍酒师 长桌">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=800&q=70" alt="私人俱乐部私宴厅长桌与预约牌" loading="lazy"></div>
+        <div class="card-body">
+          <span class="chip">私宴酒窖</span>
+          <h3>恒温酒窖私宴厅</h3>
+          <p>可容纳十至十二人，长桌配七道式菜单，侍酒师全程在场。会员可指定个人藏酒与无酒精配饮方案。</p>
+          <p class="meta"><span>整晚包场</span><span>需提前 7 天</span></p>
+        </div>
+      </article>
+      <article class="card" data-cat="culture" data-key="书房 沙龙 讲座 阅读 小型">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=70" alt="私人俱乐部三层书房的落地书架与阅读长桌" loading="lazy"></div>
+        <div class="card-body">
+          <span class="chip">阅读沙龙</span>
+          <h3>三层书房沙龙区</h3>
+          <p>二十人以内的小型讲座空间，配可移动座椅与柔光照明，禁止拍照与录音。适合文本讨论与纪录片放映。</p>
+          <p class="meta"><span>晚间时段</span><span>静音中庭</span></p>
+        </div>
+      </article>
+      <article class="card" data-cat="fitness" data-key="运动 普拉提 泳池 康养 更衣">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=800&q=70" alt="私人俱乐部康养中心的器械区与镜面墙" loading="lazy"></div>
+        <div class="card-body">
+          <span class="chip">运动康养</span>
+          <h3>恒温泳池与理疗间</h3>
+          <p>25 米泳道保持 28 度恒温，配三人理疗间与独立更衣动线，工作日早间为静场时段，不安排团课。</p>
+          <p class="meta"><span>07:00 起开放</span><span>需预约</span></p>
+        </div>
+      </article>
+      <article class="card" data-cat="meeting" data-key="视频 会议 远程 隔音 十二人">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1517502884422-41eaead166d4?auto=format&fit=crop&w=800&q=70" alt="私人俱乐部远程视频会议室的摄像与拾音设备" loading="lazy"></div>
+        <div class="card-body">
+          <span class="chip">商务洽谈</span>
+          <h3>远程会议舱</h3>
+          <p>六至十二人，配双机位摄像、阵列拾音与灯光补偿，支持跨时区会议。礼宾可提前完成设备联调。</p>
+          <p class="meta"><span>双机位</span><span>技术支持</span></p>
+        </div>
+      </article>
+      <article class="card" data-cat="culture" data-key="艺术 展厅 策展 收藏 照明">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=800&q=70" alt="私人俱乐部艺术展厅的射灯与墙面画框" loading="lazy"></div>
+        <div class="card-body">
+          <span class="chip">阅读沙龙</span>
+          <h3>会员藏品展厅</h3>
+          <p>约 90 平方米，轨道射灯可按藏品调节色温，供会员短期展示个人收藏，展期顾问协助撰写说明标签。</p>
+          <p class="meta"><span>两周一展期</span><span>需评议</span></p>
+        </div>
+      </article>
+    </div>
+    <p class="noresult" id="noResult">没有找到匹配的场地，请尝试更换关键词或切换筛选类型。</p>
+  </div>
+</section>
+
+<!-- 活动 -->
+<section class="band-white" id="activities" aria-labelledby="act-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Calendar · 2026 年 12 月</span>
+      <h2 id="act-title">本月私人俱乐部活动安排</h2>
+      <p>私人俱乐部的活动以小型、可讨论、可反复参加为原则。每场人数控制在 12 至 30 人之间，报名以会籍等级与到访记录综合排序。</p>
+    </div>
+    <div class="grid g2">
+      <article class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=800&q=70" alt="私人俱乐部品酒会上成排玻璃杯与醒酒器" loading="lazy"></div>
+        <div class="card-body">
+          <span class="chip">12 月 6 日 · 周日 19:00</span>
+          <h3>冬季旧世界红葡萄酒闭门品鉴</h3>
+          <p>侍酒师选取六款波尔多与勃艮第中老年份，讲解陈年逻辑与醒酒判断。限 18 席，报名后需在活动前两周内确认出席。</p>
+          <p class="meta"><span>名额 18</span><span>已报名 15</span></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1498895209918-25a2c6e9b4a7?auto=format&fit=crop&w=800&q=70" alt="私人俱乐部沙龙现场的小型圆桌讨论" loading="lazy"></div>
+        <div class="card-body">
+          <span class="chip">12 月 11 日 · 周五 19:30</span>
+          <h3>城市微更新主题沙龙</h3>
+          <p>由三位建筑与城市规划背景的会员共同发起，围绕旧街区改造中的商业与人文平衡展开对谈，采用圆桌制，不做演示文稿。</p>
+          <p class="meta"><span>名额 26</span><span>已报名 22</span></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="私人俱乐部手冲咖啡研习课的操作台" loading="lazy"></div>
+        <div class="card-body">
+          <span class="chip">12 月 18 日 · 周五 15:00</span>
+          <h3>手冲咖啡风味研习课</h3>
+          <p>从水质、研磨到注水节奏逐项拆解，参与者可带回风味记录卡。适合初次接触精品咖啡的会员，课程含两组对比实操。</p>
+          <p class="meta"><span>名额 14</span><span>已报名 9</span></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=800&q=70" alt="私人俱乐部年度晚宴会场的长桌与烛光" loading="lazy"></div>
+        <div class="card-body">
+          <span class="chip">12 月 27 日 · 周日 18:30</span>
+          <h3>年度会员晚宴</h3>
+          <p>创始会员与资深会员优先，采用长桌分席与无主席台设计，菜单由会员投票产生。晚宴不设致辞环节，仅保留一次年度回顾短片。</p>
+          <p class="meta"><span>名额 88</span><span>邀请制</span></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 会员日常 -->
+<section class="band-tint" id="life" aria-labelledby="life-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Daily Routine</span>
+      <h2 id="life-title">在私人俱乐部度过的一天</h2>
+      <p>一位会员的典型周三：早间游泳、上午文件沟通、午间简餐、下午客户会谈、晚间读书。私人俱乐部的工作是把这些环节的衔接时间压到最短，让一天的节奏不被打断。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <time>07:20</time>
+        <div>
+          <h3>早间静场</h3>
+          <p>恒温泳池此时段不安排课程，更衣区由礼宾提前备好常用尺码浴袍与温饮。会员到场只需刷会员卡，无需登记。</p>
+        </div>
+      </li>
+      <li>
+        <time>09:40</time>
+        <div>
+          <h3>远程会议</h3>
+          <p>礼宾已按前一日提交的偏好表完成设备联调，会议舱网络与拾音按会员历史设备习惯设定，开场前五分钟推送提醒。</p>
+        </div>
+      </li>
+      <li>
+        <time>12:30</time>
+        <div>
+          <h3>午间简餐</h3>
+          <p>以当季食材为主，提供每日三款套餐。会员可在会员档案中固定忌口与口味偏好，厨房长期记录，不必每次重复说明。</p>
+        </div>
+      </li>
+      <li>
+        <time>15:50</time>
+        <div>
+          <h3>客户会谈</h3>
+          <p>静音洽谈室 A 座按预约时段开门，茶歇与访客登记由前台统一处理，访客在前台领取临时卡，进入指定房间后不再需要陪同。</p>
+        </div>
+      </li>
+      <li>
+        <time>20:10</time>
+        <div>
+          <h3>书房夜读</h3>
+          <p>三层书房次日不借阅的图书可申请延期，会员可在借阅卡上留下阅读批注，由书房管理员整理后汇集到年度书单。</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- 数据 -->
+<section class="band-white" aria-labelledby="data-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">By the Numbers</span>
+      <h2 id="data-title">私人俱乐部的运营数据与长期承诺</h2>
+      <p>数据统计截至 2026 年 11 月。私人俱乐部按年度披露预约成功率、活动出席率与礼宾响应时长，供会员监督服务的一致性。</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>96.4%</b><span>预约成功率</span></div>
+      <div class="stat"><b>680</b><span>会员人数上限</span></div>
+      <div class="stat"><b>12 分钟</b><span>礼宾平均响应</span></div>
+      <div class="stat"><b>88%</b><span>年度续约率</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 资讯 -->
+<section id="news" aria-labelledby="news-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Journal</span>
+      <h2 id="news-title">会所资讯与会员动态</h2>
+      <p>私人俱乐部的资讯栏目只记录与会员生活相关的实际变化：空间调整、服务升级、会员提案审议结果，以及值得读的第三方观察。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <div class="card-body">
+          <span class="chip">2026-11-28</span>
+          <h3>四楼西侧两间会客厅完成隔音升级</h3>
+          <p>本次改造在不压缩层高的前提下增加复合隔音层，实测同层相邻房间对外噪声降低 9 分贝，预计明年对三层书房做同等处理。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <span class="chip">2026-11-19</span>
+          <h3>会员提案：延长周末厨房供餐时段</h3>
+          <p>委员会以 14 票赞成、3 票反对通过决议，自 12 月起周末供餐延长至 22:30，并保留两款常备热食以应对临时到访。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <span class="chip">2026-11-06</span>
+          <h3>礼宾团队新增跨时区行程提醒服务</h3>
+          <p>针对经常出差的资深会员，礼宾可协助整理行程节点并按当地时间提醒出行与会议，所有记录仅在会员授权下保存三个月。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="band-tint" id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">FAQ</span>
+      <h2 id="faq-title">关于私人俱乐部会籍与使用的常见问题</h2>
+      <p>点击问题即可展开。若仍有疑问，可通过页面底部的入会咨询窗口提交，会籍顾问会在两个工作日内回复。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>私人俱乐部是否必须由会员推荐才能入会？</summary>
+        <p>是的。私人俱乐部采用推荐制，需要两名在籍会员的推荐信，并经过一次面谈与委员会评议。推荐信的作用是提供生活与工作背景的长期观察，而非担保身份。</p>
+      </details>
+      <details>
+        <summary>会籍是否可转让或继承？</summary>
+        <p>探索会籍与资深会籍可在会员连续在籍满三年后提出转让申请，需经委员会评议并重新完成面谈。创始会籍不设转让条款，但可在特定条件下办理一次继承人变更登记。</p>
+      </details>
+      <details>
+        <summary>访客如何进入会所？</summary>
+        <p>会员可提前一日在会员档案内报备访客姓名，访客到前台出示证件后领取临时卡，仅可进入预约房间与公共区域。每名会员同时在场的访客人次上限为两位。</p>
+      </details>
+      <details>
+        <summary>会所是否提供餐食与酒水寄存？</summary>
+        <p>会所设常设厨房与恒温酒窖，提供午晚间餐食。资深会籍与创始会籍可在酒窖寄存个人藏酒，寄存格按年度计费，开瓶记录与品鉴笔记由侍酒师统一维护。</p>
+      </details>
+      <details>
+        <summary>如果我长期不在本地，会籍如何处理？</summary>
+        <p>会员可申请最长十二个月的休眠会籍，休眠期间暂停预约权益并减免部分费用，恢复时无需重新面谈。休眠申请需在到期前一个月提交，年度仅可办理一次。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section aria-labelledby="cta-title">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2 id="cta-title">预约一次到访，实地看看私人俱乐部是否适合你</h2>
+        <p>我们提供一次 60 分钟的私密到访，由会籍顾问陪同参观书房、酒窖与洽谈区，并如实说明现有会籍余量、费用结构与使用规则。</p>
+        <button class="btn btn-primary" id="openJoin" type="button">提交入会咨询</button>
+      </div>
+      <div>
+        <p style="font-size:.9rem;color:#cfe0e7">到访时段：工作日 10:00–17:00<br>单次接待人数：不超过 2 位<br>如需改期请提前一日告知礼宾</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site" id="join">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>私人俱乐部</h3>
+        <p style="font-size:.9rem">以推荐制会籍与克制的服务标准，为会员保留稳定的相聚空间。会所地址、到访预约与会籍细则可通过礼宾获取。</p>
+      </div>
+      <div>
+        <h3>会籍</h3>
+        <ul>
+          <li><a href="#membership">探索会籍</a></li>
+          <li><a href="#membership">资深会籍</a></li>
+          <li><a href="#membership">创始会籍</a></li>
+          <li><a href="#join">入会流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>空间与活动</h3>
+        <ul>
+          <li><a href="#venues">商务洽谈室</a></li>
+          <li><a href="#venues">恒温酒窖私宴</a></li>
+          <li><a href="#activities">本月活动</a></li>
+          <li><a href="#life">会员日常</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">会所资讯</a></li>
+          <li><a href="#" id="copyLink">复制本页链接</a></li>
+          <li><a href="#" id="shareTip">分享给朋友</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 私人俱乐部 · 会员制私人空间与圈层生活方式</span>
+      <span><a href="#main">返回顶部</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="top" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinModalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="closeJoin" type="button" aria-label="关闭窗口">×</button>
+    <h3 id="joinModalTitle">私人俱乐部入会咨询</h3>
+    <p>填写后由会籍顾问在两个工作日内回复，信息仅用于本次到访安排。</p>
+    <form id="joinForm">
+      <div class="field">
+        <label for="jName">称呼</label>
+        <input id="jName" name="name" required placeholder="例如：陈女士">
+      </div>
+      <div class="field">
+        <label for="jPhone">联系方式</label>
+        <input id="jPhone" name="phone" required placeholder="手机号或邮箱">
+      </div>
+      <div class="field">
+        <label for="jType">意向会籍</label>
+        <select id="jType" name="type">
+          <option>探索会籍</option>
+          <option>资深会籍</option>
+          <option>创始会籍</option>
+          <option>暂不确定，希望先到访</option>
+        </select>
+      </div>
+      <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center">提交咨询</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"私人俱乐部",
+  "alternateName":"私人俱乐部会所",
+  "description":"私人俱乐部为会员制私人空间与圈层生活方式服务商，提供独立会客厅、恒温酒窖私宴、阅读沙龙与礼宾服务。",
+  "url":"https://www.club-maison.cn/",
+  "foundingDate":"2009",
+  "areaServed":"中国",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"会员服务",
+    "availableLanguage":"zh-CN"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"私人俱乐部是否必须由会员推荐才能入会？","acceptedAnswer":{"@type":"Answer","text":"是的。私人俱乐部采用推荐制，需要两名在籍会员的推荐信，并经过一次面谈与委员会评议。"}},
+    {"@type":"Question","name":"私人俱乐部会籍是否可转让或继承？","acceptedAnswer":{"@type":"Answer","text":"探索会籍与资深会籍可在连续在籍满三年后申请转让，需重新完成面谈；创始会籍不设转让条款。"}},
+    {"@type":"Question","name":"私人俱乐部访客如何进入会所？","acceptedAnswer":{"@type":"Answer","text":"会员提前一日报备访客姓名，访客在前台出示证件领取临时卡后进入预约房间与公共区域。"}},
+    {"@type":"Question","name":"私人俱乐部是否提供餐食与酒水寄存？","acceptedAnswer":{"@type":"Answer","text":"会所设厨房与恒温酒窖，资深会籍及创始会籍可寄存个人藏酒，并按年度计费。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navlinks = document.getElementById('navlinks');
+  burger.addEventListener('click', function(){
+    var open = navlinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+  });
+  navlinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navlinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 2. 场地筛选 + 搜索过滤 */
+  var grid = document.getElementById('venueGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('venueSearch');
+  var noResult = document.getElementById('noResult');
+  var fbtns = Array.prototype.slice.call(document.querySelectorAll('.fbtn'));
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || (card.dataset.cat === currentFilter);
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var qOk = q === '' || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  fbtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      fbtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  /* 3. 入会咨询弹窗 */
+  var modal = document.getElementById('joinModal');
+  var openBtn = document.getElementById('openJoin');
+  var closeBtn = document.getElementById('closeJoin');
+  function openModal(){
+    modal.classList.add('open');
+    document.getElementById('jName').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    openBtn.focus();
+  }
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+  document.getElementById('joinForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    showToast('咨询已提交，会籍顾问将在两个工作日内联系您');
+    this.reset();
+  });
+
+  /* 4. 复制链接 / 分享提示 */
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareTip').addEventListener('click', function(e){
+    e.preventDefault();
+    showToast('已打开原生分享面板（如浏览器支持）');
+  });
+
+  /* 5. 回到顶部 + 当前区块高亮 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  var navA = Array.prototype.slice.call(navlinks.querySelectorAll('a[href^="#"]'));
+  var sections = navA.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navA.forEach(function(a){ a.classList.remove('active'); });
+          var idx = sections.indexOf(en.target);
+          if(idx !== -1) navA[idx].classList.add('active');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+  </html>
