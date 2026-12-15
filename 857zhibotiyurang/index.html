@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>857直播体育_高清体育赛事直播平台_篮球足球实时赛程与比分</title>
+<meta name="description" content="857直播体育是专注高清体育赛事直播的平台，提供篮球、足球等热门赛事实时直播、赛程预告与比分数据，打造流畅稳定的观赛体验。">
+<meta name="keywords" content="857直播体育,体育直播,篮球直播,足球直播,赛事直播,实时比分">
+<meta property="og:title" content="857直播体育_高清体育赛事直播平台">
+<meta property="og:description" content="857直播体育提供高清篮球、足球赛事直播，实时赛程比分与精彩集锦，观赛体验流畅稳定。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "857直播体育",
+  "alternateName": "857体育直播",
+  "url": "https://www.857live-sports.example.com/",
+  "description": "857直播体育是专注高清体育赛事直播的平台，提供篮球、足球赛事实时直播、赛程与比分数据。",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --brand:#1b5cff;
+  --brand-deep:#0d3bb0;
+  --accent:#ff6a2b;
+  --ink:#14203a;
+  --ink-soft:#4a5875;
+  --line:#e2e8f4;
+  --bg:#f4f7fd;
+  --card:#ffffff;
+  --ok:#12a670;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(20,32,58,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+.btn{
+  display:inline-flex;align-items:center;gap:.4em;
+  padding:.72em 1.5em;border-radius:999px;border:1px solid transparent;
+  font-size:.95rem;font-weight:600;cursor:pointer;transition:.22s ease;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:var(--brand);color:var(--brand)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(27,92,255,.08)}
+:focus-visible{outline:3px solid rgba(255,106,43,.55);outline-offset:2px}
+
+/* ===== Header ===== */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.32rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep)}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#5b8bff 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+}
+.nav-links{display:flex;align-items:center;gap:.3rem}
+.nav-links a{
+  padding:.5em .85em;border-radius:10px;font-size:.94rem;font-weight:500;color:var(--ink-soft);
+  transition:.2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand);background:rgba(27,92,255,.07)}
+.nav-links a.active{color:var(--brand);background:rgba(27,92,255,.09);font-weight:700}
+.nav-cta{display:flex;align-items:center;gap:.6rem}
+.menu-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px;
+}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(27,92,255,.28),transparent 65%),
+    radial-gradient(700px 380px at 4% 110%,rgba(255,106,43,.20),transparent 62%),
+    linear-gradient(160deg,#0c1631,#132a5e 55%,#1a3c85);
+  color:#eaf0ff;
+  padding:4.6rem 0 4rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.82rem;font-weight:600;letter-spacing:.12em;
+  padding:.4em 1em;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);
+  color:#d5e2ff;
+}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3.05rem);line-height:1.25;margin:1.1rem 0 1rem;font-weight:800;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#8fb2ff}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:#c7d5f5;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:1.8rem}
+.hero-actions .btn-primary{background:var(--accent)}
+.hero-actions .btn-primary:hover{background:#e4571b}
+.hero-actions .btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.hero-actions .btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-stats{display:flex;gap:2.2rem;margin-top:2.4rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.6rem;color:#fff;letter-spacing:.5px}
+.hero-stats span{font-size:.86rem;color:#a7bae0}
+.hero-media{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(3,10,30,.5);
+  border:1px solid rgba(255,255,255,.18);position:relative;
+}
+.hero-media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.live-badge{
+  position:absolute;top:14px;left:14px;display:inline-flex;align-items:center;gap:.4rem;
+  background:rgba(255,60,60,.92);color:#fff;font-size:.78rem;font-weight:700;
+  padding:.32em .8em;border-radius:999px;letter-spacing:.06em;
+}
+.live-badge i{width:7px;height:7px;border-radius:50%;background:#fff;animation:pulse 1.4s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.media-cap{position:absolute;left:0;right:0;bottom:0;padding:1.6rem .95rem .8rem;font-size:.84rem;background:linear-gradient(transparent,rgba(4,10,26,.85))}
+
+/* ===== Section basics ===== */
+section{padding:4rem 0}
+.sec-head{max-width:44em;margin-bottom:2.2rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand);background:rgba(27,92,255,.09);padding:.32em .9em;border-radius:999px;
+}
+.sec-head h2{font-size:clamp(1.42rem,2.6vw,1.95rem);margin:.75rem 0 .55rem;font-weight:800;letter-spacing:.4px}
+.sec-head p{color:var(--ink-soft);font-size:.98rem}
+
+/* ===== Feature cards ===== */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.5rem;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+  position:relative;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 38px rgba(20,32,58,.13);border-color:#c9d8fb}
+.card .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(135deg,rgba(27,92,255,.14),rgba(255,106,43,.14));
+  color:var(--brand);font-size:1.25rem;font-weight:800;margin-bottom:.9rem;
+}
+.card h3{font-size:1.08rem;margin-bottom:.45rem;font-weight:700}
+.card p{font-size:.92rem;color:var(--ink-soft)}
+
+/* ===== Schedule ===== */
+#schedule{background:#fff}
+.filter-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  padding:.48em 1.15em;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);font-size:.9rem;font-weight:600;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(27,92,255,.28)}
+.match-list{display:grid;gap:.9rem}
+.match{
+  display:grid;grid-template-columns:96px 1fr auto auto;gap:1rem;align-items:center;
+  background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:1rem 1.25rem;
+  transition:.22s;
+}
+.match:hover{background:#eef3ff;border-color:#c6d8ff}
+.match .time{font-size:.85rem;font-weight:700;color:var(--brand-deep)}
+.match .time small{display:block;font-weight:500;color:var(--ink-soft)}
+.match .teams{font-weight:700;font-size:1rem}
+.match .teams span{color:var(--ink-soft);font-weight:500;font-size:.85rem;margin-left:.5em}
+.match .tag{
+  font-size:.75rem;font-weight:700;padding:.28em .75em;border-radius:999px;
+  background:rgba(18,166,112,.12);color:var(--ok);white-space:nowrap;
+}
+.match .tag.hot{background:rgba(255,106,43,.14);color:#d9521a}
+.match .act{font-size:.86rem;color:var(--brand);font-weight:700}
+.match .act:hover{text-decoration:underline}
+.empty-tip{padding:1.4rem;text-align:center;color:var(--ink-soft);background:var(--bg);border:1px dashed var(--line);border-radius:14px;display:none}
+
+/* ===== Highlights ===== */
+.hl-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:1.6rem}
+.hl-main{
+  border-radius:var(--radius);overflow:hidden;position:relative;box-shadow:var(--shadow);background:#0d1730;
+}
+.hl-main img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.hl-main:hover img{transform:scale(1.05)}
+.hl-main .cap{position:absolute;inset:auto 0 0 0;padding:2.6rem 1.4rem 1.2rem;background:linear-gradient(transparent,rgba(5,12,30,.9));color:#fff}
+.hl-main .cap h3{font-size:1.15rem;margin-bottom:.3rem}
+.hl-main .cap p{font-size:.86rem;color:#c3d1ee}
+.hl-side{display:grid;gap:1rem}
+.hl-item{
+  display:grid;grid-template-columns:96px 1fr;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.7rem;
+  transition:.22s;box-shadow:0 4px 14px rgba(20,32,58,.05);
+}
+.hl-item:hover{transform:translateX(4px);border-color:#c6d8ff}
+.hl-item img{width:96px;height:72px;object-fit:cover;border-radius:10px}
+.hl-item h4{font-size:.96rem;font-weight:700;line-height:1.45}
+.hl-item p{font-size:.8rem;color:var(--ink-soft);margin-top:.15rem}
+
+/* ===== Insight / FAQ ===== */
+#insight{background:linear-gradient(180deg,#fff,#eef3fd)}
+.insight-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:start}
+.insight-text p{color:var(--ink-soft);font-size:.96rem;margin-bottom:1rem}
+.insight-text p strong{color:var(--ink)}
+.mini-fig{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+  box-shadow:var(--shadow);margin-top:1rem;
+}
+.mini-fig figure{margin:0 0 .9rem}
+.mini-fig figcaption{font-size:.82rem;color:var(--ink-soft);margin-top:.5rem;text-align:center}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.2rem;background:none;border:0;cursor:pointer;
+  font-family:inherit;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--brand);transition:.25s;line-height:1}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{font-size:.9rem;color:var(--ink-soft)}
+
+/* ===== Community / Actions ===== */
+#community{background:#fff}
+.feed{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.post{
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.35rem;background:#fbfcff;
+  transition:.22s;
+}
+.post:hover{border-color:#c6d8ff;box-shadow:var(--shadow)}
+.post .who{display:flex;align-items:center;gap:.65rem;margin-bottom:.7rem}
+.avatar{
+  width:38px;height:38px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+  font-size:.85rem;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+.who b{font-size:.92rem;display:block;line-height:1.2}
+.who span{font-size:.76rem;color:var(--ink-soft)}
+.post p{font-size:.9rem;color:var(--ink-soft)}
+.post .toolbar{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.tool{
+  font-family:inherit;font-size:.82rem;font-weight:600;color:var(--ink-soft);
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.38em .9em;cursor:pointer;
+  transition:.2s;display:inline-flex;align-items:center;gap:.35em;
+}
+.tool:hover{border-color:var(--brand);color:var(--brand)}
+.tool.liked{background:rgba(255,106,43,.12);border-color:var(--accent);color:#d9521a}
+.tool.saved{background:rgba(27,92,255,.1);border-color:var(--brand);color:var(--brand-deep)}
+.tool.done{background:rgba(18,166,112,.12);border-color:var(--ok);color:var(--ok)}
+
+/* ===== CTA ===== */
+.cta{
+  background:linear-gradient(140deg,#0c1631,#173a86 70%,#1e50b8);
+  color:#eef3ff;border-radius:22px;padding:2.8rem 2rem;text-align:center;
+  box-shadow:0 22px 50px rgba(13,30,70,.3);
+}
+.cta h2{font-size:clamp(1.35rem,2.6vw,1.8rem);margin-bottom:.7rem}
+.cta p{color:#c3d2f0;max-width:38em;margin:0 auto 1.6rem;font-size:.95rem}
+.cta .btn-primary{background:var(--accent)}
+.cta .btn-primary:hover{background:#e4571b}
+
+/* ===== Footer ===== */
+footer.site{
+  background:#0a1226;color:#9db0d6;padding:3.2rem 0 1.6rem;margin-top:3rem;font-size:.9rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2.2rem}
+footer.site h4{color:#e6eeff;font-size:.98rem;margin-bottom:.9rem;font-weight:700}
+footer.site a{color:#9db0d6;transition:.2s;display:inline-block;padding:.16em 0}
+footer.site a:hover{color:#7ea7ff}
+.foot-brand .logo{color:#e6eeff;margin-bottom:.8rem}
+.foot-brand p{font-size:.86rem;max-width:26em}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:1.3rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;font-size:.82rem}
+
+/* ===== Toast & modal ===== */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,24px);
+  background:#14203a;color:#fff;font-size:.88rem;padding:.72em 1.35em;border-radius:999px;
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;z-index:150;
+  box-shadow:0 10px 24px rgba(27,92,255,.4);opacity:0;pointer-events:none;transition:.3s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,17,35,.55);z-index:180;
+  display:none;place-items:center;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.8rem 1.6rem;box-shadow:0 26px 60px rgba(0,0,0,.3);
+}
+.modal h3{font-size:1.1rem;margin-bottom:.6rem}
+.modal p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.8rem}
+.modal input,.modal textarea{
+  width:100%;font-family:inherit;font-size:.9rem;padding:.7em .9em;border:1px solid var(--line);
+  border-radius:10px;margin-bottom:.8rem;resize:vertical;color:var(--ink);
+}
+.modal input:focus,.modal textarea:focus{outline:2px solid rgba(27,92,255,.35);border-color:var(--brand)}
+.modal .row{display:flex;gap:.6rem;justify-content:flex-end;margin-top:.4rem}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .hero-media{max-width:520px}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .hl-grid{grid-template-columns:1fr}
+  .insight-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4%;box-shadow:0 16px 30px rgba(20,32,58,.1);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.75em .6em;border-radius:10px}
+  .menu-toggle{display:flex}
+  .nav-cta .btn{display:none}
+  .hero{padding:3rem 0 2.8rem}
+  .hero-stats{gap:1.6rem}
+  section{padding:2.9rem 0}
+  .cards{grid-template-columns:1fr}
+  .feed{grid-template-columns:1fr}
+  .match{grid-template-columns:1fr auto;row-gap:.4rem}
+  .match .time{grid-column:1/-1;display:flex;gap:.6rem;align-items:baseline}
+  .match .time small{display:inline}
+  .match .act{justify-self:end}
+  .foot-grid{grid-template-columns:1fr}
+  .cta{padding:2.1rem 1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="857直播体育 首页">
+      <span class="mark">857</span>857直播体育
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#features">平台优势</a></li>
+        <li><a href="#schedule">今日赛程</a></li>
+        <li><a href="#highlights">精彩集锦</a></li>
+        <li><a href="#insight">观赛指南</a></li>
+        <li><a href="#community">球迷社区</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a href="#schedule" class="btn btn-primary">进入直播</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">高清 · 稳定 · 实时数据</span>
+        <h1 id="heroTitle">857直播体育，让每一场<em>赛事直播</em>都值得守候</h1>
+        <p class="lead">857直播体育聚合篮球、足球等热门项目的赛事直播入口，配合实时比分、赛程提醒与赛后集锦，用清晰流畅的画面把赛场搬到你的屏幕前。无论是深夜的焦点大战，还是工作日下午的联赛对决，都能在这里找到稳定可靠的观赛体验。</p>
+        <div class="hero-actions">
+          <a href="#schedule" class="btn btn-primary">查看今日赛程</a>
+          <a href="#features" class="btn btn-ghost">了解平台优势</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1200+</b><span>年度赛事场次</span></div>
+          <div><b>18</b><span>覆盖运动项目</span></div>
+          <div><b>99.9%</b><span>直播稳定率</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <span class="live-badge"><i></i>正在直播</span>
+        <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=900&q=70"
+             alt="857直播体育平台正在直播的篮球赛事现场画面" width="900" height="675" loading="eager">
+        <figcaption class="media-cap">篮球焦点战直播间 · 多机位切换，实时比分同步更新</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">平台优势</span>
+        <h2 id="featTitle">为什么球迷选择 857直播体育</h2>
+        <p>从线路稳定性到数据颗粒度，857直播体育围绕「看得清、找得到、跟得上」打磨观赛流程，让体育直播回归纯粹。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">HD</div>
+          <h3>高清多码率直播</h3>
+          <p>篮球直播与足球直播均提供多档清晰度切换，网络波动时自动降码不卡顿，回到稳定环境后再平滑恢复高清，长时间观赛也不易发热掉帧。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">LIVE</div>
+          <h3>低延迟实时比分</h3>
+          <p>比分、犯规、暂停与换人信息与视频流同步推送，赛况数据每数秒刷新一次，避免「解说都喊完了，画面还在罚球」的错位体验。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">日程</div>
+          <h3>赛程智能提醒</h3>
+          <p>关注球队后，赛事直播开赛前会推送提醒，支持按项目、联赛、时间段筛选赛程，重要比赛不错过，冷门对决也能提前规划时间。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">集锦</div>
+          <h3>赛后集锦回看</h3>
+          <p>直播结束后自动生成关键回合集锦，包含绝杀、逆转与技术统计，方便错过的球迷快速补课，也适合二次观看复盘战术细节。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">多端</div>
+          <h3>手机与电脑同步</h3>
+          <p>同一账号在手机、平板、桌面浏览器间切换观赛记录，通勤路上看第一节，到家打开大屏接着看第三节，进度与收藏同步保留。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">社区</div>
+          <h3>球迷实时讨论</h3>
+          <p>直播间弹幕与赛后话题区并行，支持按球队标签筛选讨论，既能和同队球迷一起欢呼，也能在理性区交换战术分析观点。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section id="schedule" aria-labelledby="schTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">今日赛程</span>
+        <h2 id="schTitle">体育赛事直播与实时比分一览</h2>
+        <p>以下为 857直播体育今日部分赛事直播安排，点击筛选标签可按项目快速定位。赛程时间以实际开赛为准，比分数据随比赛进程动态刷新。</p>
+      </div>
+      <div class="filter-row" role="group" aria-label="赛事项目筛选">
+        <button class="chip on" data-filter="all" aria-pressed="true">全部赛事</button>
+        <button class="chip" data-filter="basketball" aria-pressed="false">篮球直播</button>
+        <button class="chip" data-filter="football" aria-pressed="false">足球直播</button>
+        <button class="chip" data-filter="other" aria-pressed="false">其他项目</button>
+      </div>
+      <div class="match-list" id="matchList">
+        <article class="match" data-cat="basketball">
+          <div class="time">19:35<small>今晚</small></div>
+          <div class="teams">东城飞鹰 <span>vs</span> 滨江猛龙</div>
+          <span class="tag hot">焦点战</span>
+          <a href="#highlights" class="act">预约观看</a>
+        </article>
+        <article class="match" data-cat="football">
+          <div class="time">20:00<small>今晚</small></div>
+          <div class="teams">海川联队 <span>vs</span> 北岭竞技</div>
+          <span class="tag">联赛第12轮</span>
+          <a href="#highlights" class="act">预约观看</a>
+        </article>
+        <article class="match" data-cat="basketball">
+          <div class="time">21:30<small>今晚</small></div>
+          <div class="teams">南湾雷霆 <span>vs</span> 星河青年</div>
+          <span class="tag">常规赛</span>
+          <a href="#highlights" class="act">预约观看</a>
+        </article>
+        <article class="match" data-cat="football">
+          <div class="time">23:15<small>今晚</small></div>
+          <div class="teams">云顶城 <span>vs</span> 西港水手</div>
+          <span class="tag hot">德比大战</span>
+          <a href="#highlights" class="act">预约观看</a>
+        </article>
+        <article class="match" data-cat="other">
+          <div class="time">14:00<small>今日下午</small></div>
+          <div class="teams">青羽俱乐部 <span>vs</span> 恒川羽队</div>
+          <span class="tag">羽毛球团体</span>
+          <a href="#highlights" class="act">预约观看</a>
+        </article>
+        <article class="match" data-cat="other">
+          <div class="time">16:20<small>今日下午</small></div>
+          <div class="teams">澜江排协 <span>vs</span> 山城女排</div>
+          <span class="tag">排球邀请赛</span>
+          <a href="#highlights" class="act">预约观看</a>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前筛选条件下暂无赛事安排，切换其他项目看看吧。</p>
+    </div>
+  </section>
+
+  <!-- HIGHLIGHTS -->
+  <section id="highlights" aria-labelledby="hlTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">精彩集锦</span>
+        <h2 id="hlTitle">赛场高光，值得反复回看</h2>
+        <p>857直播体育将每场比赛的关键回合剪辑成短集锦，配合数据看板，让赛果之外的过程同样清晰可见。</p>
+      </div>
+      <div class="hl-grid">
+        <article class="hl-main">
+          <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=1000&q=70"
+               alt="857直播体育篮球赛事集锦中球员突破上篮的瞬间" width="1000" height="625" loading="lazy">
+          <div class="cap">
+            <h3>末节连追11分，飞鹰逆转拿下开门红</h3>
+            <p>关键三分与防守反击接连命中，全场节奏在最后四分钟彻底翻转，赛后技术统计同步更新。</p>
+          </div>
+        </article>
+        <div class="hl-side">
+          <a class="hl-item" href="#insight">
+            <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=240&q=60"
+                 alt="857直播体育足球直播中前锋射门得分的画面" width="240" height="180" loading="lazy">
+            <div>
+              <h4>禁区外世界波破门，海川联队锁定胜局</h4>
+              <p>足球直播回放 · 第78分钟</p>
+            </div>
+          </a>
+          <a class="hl-item" href="#insight">
+            <img src="https://images.unsplash.com/photo-1574623452334-1e0ac2b3ccb4?auto=format&fit=crop&w=240&q=60"
+                 alt="857直播体育直播画面中篮球运动员抢篮板的动作" width="240" height="180" loading="lazy">
+            <div>
+              <h4>22个篮板统治禁区，雷霆内线全场最佳</h4>
+              <p>篮球直播集锦 · 全场数据</p>
+            </div>
+          </a>
+          <a class="hl-item" href="#insight">
+            <img src="https://images.unsplash.com/photo-1526232761682-d26e03ac148e?auto=format&fit=crop&w=240&q=60"
+                 alt="857直播体育赛事直播中足球门将扑救的精彩镜头" width="240" height="180" loading="lazy">
+            <div>
+              <h4>三连扑救保住零封，门将当选本轮最佳</h4>
+              <p>足球直播集锦 · 防守专题</p>
+            </div>
+          </a>
+          <a class="hl-item" href="#insight">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=240&q=60"
+                 alt="857直播体育平台田径赛事直播的冲刺画面" width="240" height="180" loading="lazy">
+            <div>
+              <h4>百米决赛0.02秒差距，冲线镜头逐帧回看</h4>
+              <p>综合项目直播 · 赛事回放</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT + FAQ -->
+  <section id="insight" aria-labelledby="insTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">观赛指南</span>
+        <h2 id="insTitle">读懂赛况，从一场好的体育直播开始</h2>
+        <p>观看体育赛事直播，不只是看比分变化。理解节奏、对位与临场调整，才能体会比赛的真正乐趣。</p>
+      </div>
+      <div class="insight-grid">
+        <div class="insight-text">
+          <p><strong>先看节奏，再看结果。</strong>篮球直播的胜负常常取决于转换进攻的质量，一支球队的防守回合能撑住多少强度，往往在第二节就能看出端倪。857直播体育在直播画面旁同步呈现攻防转换次数与命中率变化，帮助观众把注意力放在过程上。</p>
+          <p><strong>足球直播的看点，在无球端。</strong>很多时候进球只是结果，真正的关键在于中场压迫与边路回撤的默契。赛事直播中多机位切换能清晰看到阵型移动，配合实时比分与控球率走势，普通球迷也能逐步建立阅读比赛的能力。</p>
+          <p><strong>用数据验证观感。</strong>直播结束后查看篮板、助攻、跑动距离与关键传球等指标，能有效校正「印象流」。857直播体育将数据面板与集锦时间轴对应，点开某个回合即可看到该回合的统计变化，复盘效率更高。</p>
+          <div class="mini-fig">
+            <figure>
+              <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=720&q=65"
+                   alt="857直播体育观赛指南中的赛事数据看板与比赛画面" width="720" height="480" loading="lazy">
+              <figcaption>数据看板与直播画面联动，关键回合一目了然</figcaption>
+            </figure>
+            <p style="font-size:.86rem;color:var(--ink-soft);margin:0">建议在观看赛事直播时同时开启数据面板，重点关注失误率与二次进攻得分，这两项指标对比赛走向的解释力往往高于单场得分。</p>
+          </div>
+        </div>
+        <div>
+          <h3 style="font-size:1.08rem;margin-bottom:.9rem">常见问题</h3>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">857直播体育观看赛事直播需要登录吗？</button>
+            <div class="faq-a"><p>基础赛事直播可直接观看。登录后可享受赛程提醒、收藏球队、跨端同步观赛记录与集锦回看管理，体验更完整。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">直播画面卡顿应该如何调整？</button>
+            <div class="faq-a"><p>建议先在播放器内切换至较低码率，并确认网络环境稳定。若使用移动端，可切换至 Wi-Fi 或关闭后台占网应用。平台会自动根据带宽调整清晰度。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">赛程与实时比分多久更新一次？</button>
+            <div class="faq-a"><p>赛事直播期间的比分与关键事件通常每数秒同步一次，非比赛时间以官方发布节奏为准，页面会标注数据更新时间。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">可以回看错过的比赛吗？</button>
+            <div class="faq-a"><p>可以。大部分赛事在直播结束后会提供完整回放与精华集锦，收藏后可随时在个人中心找到，方便复盘或补看。</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMUNITY -->
+  <section id="community" aria-labelledby="comTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">球迷社区</span>
+        <h2 id="comTitle">和同好一起，聊透每一场比赛</h2>
+        <p>赛前预判、临场吐槽、赛后复盘，857直播体育的社区让体育直播不再是一个人的深夜。</p>
+      </div>
+      <div class="feed">
+        <article class="post" data-id="p1">
+          <div class="who">
+            <span class="avatar">林</span>
+            <div><b>林间看台</b><span>篮球直播 · 12分钟前</span></div>
+          </div>
+          <p>飞鹰这套小阵容的换防速度太快了，猛龙外线被逼得只能强投。第三节还剩四分钟就拉开到两位数，感觉今晚的赛事直播节奏完全被主队掌控。</p>
+          <div class="toolbar">
+            <button class="tool like" aria-pressed="false">👍 点赞 <span class="num">36</span></button>
+            <button class="tool save" aria-pressed="false">☆ 收藏</button>
+            <button class="tool copy" data-copy="https://www.857live-sports.example.com/#community">🔗 复制链接</button>
+          </div>
+        </article>
+        <article class="post" data-id="p2">
+          <div class="who">
+            <span class="avatar">周</span>
+            <div><b>周日下午茶</b><span>足球直播 · 28分钟前</span></div>
+          </div>
+          <p>海川联队那个世界波真不是运气，回看集锦能看到他提前观察了门将站位。857直播体育的回放功能可以拖时间轴，比单纯看动图过瘾多了。</p>
+          <div class="toolbar">
+            <button class="tool like" aria-pressed="false">👍 点赞 <span class="num">54</span></button>
+            <button class="tool save" aria-pressed="false">☆ 收藏</button>
+            <button class="tool copy" data-copy="https://www.857live-sports.example.com/#community">🔗 复制链接</button>
+          </div>
+        </article>
+        <article class="post" data-id="p3">
+          <div class="who">
+            <span class="avatar">陈</span>
+            <div><b>陈老师讲战术</b><span>赛事解析 · 1小时前</span></div>
+          </div>
+          <p>今晚德比战的看点在中场，西港水手如果继续双边锋内切，云顶城的肋部空间会很危险。建议看体育直播时多留意无球跑动，比分之外的细节才是乐趣。</p>
+          <div class="toolbar">
+            <button class="tool like" aria-pressed="false">👍 点赞 <span class="num">88</span></button>
+            <button class="tool save" aria-pressed="false">☆ 收藏</button>
+            <button class="tool copy" data-copy="https://www.857live-sports.example.com/#community">🔗 复制链接</button>
+          </div>
+        </article>
+        <article class="post" data-id="p4">
+          <div class="who">
+            <span class="avatar">许</span>
+            <div><b>许愿看全场</b><span>综合项目 · 2小时前</span></div>
+          </div>
+          <p>羽毛球团体赛的直播画质很稳，慢镜头回放能看清落点，排球的邀请赛也顺手预约了。希望 857直播体育多增加一些非球类的赛事直播入口，选择面会更广。</p>
+          <div class="toolbar">
+            <button class="tool like" aria-pressed="false">👍 点赞 <span class="num">21</span></button>
+            <button class="tool save" aria-pressed="false">☆ 收藏</button>
+            <button class="tool copy" data-copy="https://www.857live-sports.example.com/#community">🔗 复制链接</button>
+          </div>
+        </article>
+      </div>
+      <div style="margin-top:1.6rem;display:flex;flex-wrap:wrap;gap:.8rem">
+        <button class="btn btn-primary" id="submitBtn">我要投稿赛评</button>
+        <button class="btn btn-ghost" id="reportBtn">举报不实信息</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="ctaTitle">把握每一次开赛，从 857直播体育 开始</h2>
+        <p>收藏你支持的球队，开赛前收到提醒；赛事直播、实时比分与精彩集锦一站打通。今天的比赛，就别再错过第二节了。</p>
+        <a href="#schedule" class="btn btn-primary">立即查看赛事直播</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="#top" class="logo"><span class="mark">857</span>857直播体育</a>
+        <p>857直播体育专注于体育赛事直播体验，覆盖篮球直播、足球直播及综合项目，提供实时比分、赛程提醒与赛后集锦。</p>
+      </div>
+      <div>
+        <h4>平台导航</h4>
+        <ul>
+          <li><a href="#features">平台优势</a></li>
+          <li><a href="#schedule">今日赛程</a></li>
+          <li><a href="#highlights">精彩集锦</a></li>
+          <li><a href="#insight">观赛指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门项目</h4>
+        <ul>
+          <li><a href="#schedule">篮球直播</a></li>
+          <li><a href="#schedule">足球直播</a></li>
+          <li><a href="#schedule">羽毛球赛事直播</a></li>
+          <li><a href="#schedule">排球直播</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务与帮助</h4>
+        <ul>
+          <li><a href="#insight">常见问题</a></li>
+          <li><a href="#community">球迷社区</a></li>
+          <li><a href="#community">投稿入口</a></li>
+          <li><a href="#insight">观赛设备建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 857直播体育 · 高清体育赛事直播平台</span>
+      <span>页面内容为品牌展示与观赛资讯，赛事安排以实际开赛信息为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">投稿赛评</h3>
+    <p id="modalDesc">分享你对赛事直播的观察与解析，我们会择优展示在球迷社区。</p>
+    <div id="modalForm">
+      <input type="text" id="fName" placeholder="你的昵称" aria-label="昵称">
+      <textarea id="fText" rows="4" placeholder="写下你关注的赛事与观点" aria-label="投稿内容"></textarea>
+    </div>
+    <div class="row">
+      <button class="btn btn-ghost" id="modalCancel">关闭</button>
+      <button class="btn btn-primary" id="modalOk">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      navLinks.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 赛程筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var matches = document.querySelectorAll('#matchList .match');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('on');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      matches.forEach(function(m){
+        var ok = (f === 'all') || (m.getAttribute('data-cat') === f);
+        m.style.display = ok ? '' : 'none';
+        if(ok) visible++;
+      });
+      emptyTip.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('.tool.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var n = parseInt(num.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      num.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      toast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.tool.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      toast(saved ? '已加入收藏，可在个人中心查看' : '已取消收藏');
+    });
+  });
+  document.querySelectorAll('.tool.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || location.href;
+      function done(){
+        btn.classList.add('done');
+        btn.textContent = '✓ 已复制';
+        toast('链接已复制到剪贴板');
+        setTimeout(function(){
+          btn.classList.remove('done');
+          btn.textContent = '🔗 复制链接';
+        }, 2400);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){ toast('复制失败，请手动选择链接'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = text; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }catch(e){ toast('复制失败，请手动选择链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 投稿 / 举报弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalForm = document.getElementById('modalForm');
+  var fName = document.getElementById('fName');
+  var fText = document.getElementById('fText');
+  var mode = 'submit';
+
+  function openModal(m){
+    mode = m;
+    if(m === 'submit'){
+      modalTitle.textContent = '投稿赛评';
+      modalDesc.textContent = '分享你对赛事直播的观察与解析，我们会择优展示在球迷社区。';
+      modalForm.style.display = '';
+      fName.value = ''; fText.value = '';
+    }else{
+      modalTitle.textContent = '举报反馈';
+      modalDesc.textContent = '请说明需要核查的内容，我们会尽快处理，感谢你共同维护社区环境。';
+      modalForm.style.display = '';
+      fName.value = ''; fText.value = '';
+      fText.placeholder = '请描述举报原因，例如不实信息、无关内容等';
+    }
+    mask.classList.add('show');
+    setTimeout(function(){ fName.focus(); }, 60);
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+
+  document.getElementById('submitBtn').addEventListener('click', function(){ openModal('submit'); });
+  document.getElementById('reportBtn').addEventListener('click', function(){ openModal('report'); });
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('modalOk').addEventListener('click', function(){
+    var name = fName.value.trim();
+    var text = fText.value.trim();
+    if(!name || !text){
+      toast('请填写昵称和内容后再提交');
+      return;
+    }
+    closeModal();
+    toast(mode === 'submit' ? '投稿已提交，审核通过后将展示' : '举报已提交，我们会在 24 小时内核查');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
