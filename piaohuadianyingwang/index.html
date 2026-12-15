@@ -1,0 +1,691 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>飘花电影网官网_高清电影在线播放_影视资源推荐站</title>
+<meta name="description" content="飘花电影网官网提供高清电影在线播放、影视资源推荐与片单解析，覆盖热门新片、剧集榜单和影迷社区，界面清爽流畅，支持手机与电脑访问。">
+<meta name="keywords" content="飘花电影网官网,高清电影在线播放,影视资源推荐,免费电影,影视榜单">
+<meta property="og:title" content="飘花电影网官网_高清电影在线播放_影视资源推荐站">
+<meta property="og:description" content="飘花电影网官网聚合高清电影在线播放与影视资源推荐，提供片单解析、榜单更新与影迷社区，移动端优先响应式体验。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#1f6feb;
+  --primary-dark:#0f4bb8;
+  --accent:#f26d5b;
+  --ink:#16202c;
+  --ink-soft:#42546a;
+  --line:#dde6f2;
+  --bg:#f4f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,40,80,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-size:1.28rem;font-weight:800;letter-spacing:.5px;color:var(--primary-dark)}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto;display:flex;gap:.35rem;flex-wrap:wrap;align-items:center}
+.nav a{padding:.42rem .72rem;border-radius:10px;color:var(--ink-soft);font-size:.95rem}
+.nav a:hover,.nav a:focus-visible{background:#e8f1ff;color:var(--primary-dark);text-decoration:none;outline:none}
+.nav a:focus-visible{box-shadow:0 0 0 2px var(--primary)}
+.menu-btn{display:none;margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.42rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink)}
+.filter-input{
+  border:1px solid var(--line);border-radius:10px;padding:.42rem .7rem;font-size:.9rem;
+  background:#fff;color:var(--ink);width:11rem;transition:box-shadow .2s;
+}
+.filter-input:focus{outline:none;box-shadow:0 0 0 3px rgba(31,111,235,.22);border-color:var(--primary)}
+.select{border:1px solid var(--line);border-radius:10px;padding:.42rem .6rem;font-size:.9rem;background:#fff;color:var(--ink)}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#0f4bb8 0%,#1f6feb 52%,#3f9bf0 100%);
+  color:#fff;padding:3.2rem 0 2.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -8% -40% -8%;height:70%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.18),transparent);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.65rem,3.4vw,2.5rem);font-weight:800;letter-spacing:.5px}
+.hero p{font-size:1.02rem;color:rgba(255,255,255,.92);max-width:38em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-block;border-radius:12px;padding:.68rem 1.2rem;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:#fff;color:var(--primary-dark);box-shadow:0 8px 20px rgba(0,0,0,.16)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 12px 26px rgba(0,0,0,.22)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.4rem;margin-top:1.6rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.45rem;font-weight:800}
+.stat span{font-size:.85rem;color:rgba(255,255,255,.82)}
+.hero-art img{border-radius:var(--radius);box-shadow:0 18px 40px rgba(0,0,0,.28);border:3px solid rgba(255,255,255,.35)}
+
+/* Sections */
+section{padding:3rem 0}
+section h2{font-size:clamp(1.35rem,2.4vw,1.85rem);font-weight:800;color:var(--ink)}
+.section-lead{color:var(--ink-soft);max-width:46em;margin-bottom:1.6rem}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--primary);text-transform:uppercase;margin-bottom:.4rem}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 36px rgba(20,40,80,.15);border-color:#bfd6f7}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card h3{font-size:1.06rem;margin:0}
+.card p{margin:0;color:var(--ink-soft);font-size:.92rem}
+.tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:auto;padding-top:.6rem}
+.tag{font-size:.76rem;padding:.16rem .55rem;border-radius:999px;background:#eaf2ff;color:var(--primary-dark);font-weight:600}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--ink-soft)}
+.card-actions{display:flex;gap:.5rem;margin-top:.7rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.28rem .72rem;font-size:.8rem;cursor:pointer;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--primary);color:var(--primary-dark);background:#f0f6ff}
+.mini-btn[aria-pressed="true"]{background:#eaf2ff;border-color:var(--primary);color:var(--primary-dark);font-weight:700}
+.mini-btn.liked{color:#e0463a;border-color:#f6b9b3;background:#fff1ef}
+
+/* Feature list */
+.feature-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.feature{
+  background:linear-gradient(180deg,#ffffff,#f8fbff);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.3rem 1.2rem;box-shadow:var(--shadow);
+}
+.feature h3{font-size:1.05rem;margin-bottom:.4rem;color:var(--primary-dark)}
+.feature p{margin:0;color:var(--ink-soft);font-size:.94rem}
+
+/* Ranking list */
+.rank-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.rank-list li{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+  display:flex;gap:.9rem;align-items:flex-start;box-shadow:0 6px 18px rgba(20,40,80,.06);
+  transition:border-color .2s,transform .2s;
+}
+.rank-list li:hover{border-color:#bfd6f7;transform:translateY(-3px)}
+.rank-num{
+  flex:0 0 auto;width:2rem;height:2rem;border-radius:10px;display:grid;place-items:center;
+  font-weight:800;font-size:.95rem;background:var(--primary);color:#fff;
+}
+.rank-list li:nth-child(1) .rank-num{background:#e0463a}
+.rank-list li:nth-child(2) .rank-num{background:var(--accent)}
+.rank-info strong{display:block;font-size:1rem}
+.rank-info span{font-size:.86rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq{max-width:900px;margin-inline:auto}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;
+  padding:.9rem 1.1rem;box-shadow:0 6px 16px rgba(20,40,80,.05);
+}
+.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--primary);font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{content:"－"}
+.faq details[open] summary{color:var(--primary-dark)}
+.faq p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.95rem}
+
+/* Newsletter / CTA band */
+.band{
+  background:linear-gradient(120deg,#123a8a,#1f6feb);
+  color:#fff;border-radius:22px;padding:2.2rem clamp(1.2rem,4vw,2.6rem);
+  display:flex;gap:1.6rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+  box-shadow:0 18px 40px rgba(15,75,184,.28);
+}
+.band h2{color:#fff;margin-bottom:.3rem}
+.band p{margin:0;color:rgba(255,255,255,.9);max-width:42em;font-size:.96rem}
+.band-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.band-form input{
+  border:none;border-radius:12px;padding:.7rem .9rem;font-size:.92rem;min-width:12rem;
+}
+.band-form input:focus{outline:none;box-shadow:0 0 0 3px rgba(255,255,255,.5)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#16202c;color:#fff;padding:.7rem 1.1rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+  box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Footer */
+.site-footer{background:#0f1a2a;color:#c6d3e4;padding:2.6rem 0 1.4rem;margin-top:1.5rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#9fb2c9}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem}
+.site-footer a{color:#9fb2c9}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8199b3;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(15,75,184,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{order:-1}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .grid-3,.grid-4{grid-template-columns:1fr}
+  .rank-list{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .menu-btn{display:inline-block}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:.6rem;margin-top:.6rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .8rem}
+  .hero{padding:2.4rem 0 2rem}
+  .band{padding:1.6rem 1.2rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo" aria-label="飘花电影网官网">飘花<span>电影</span>网官网</div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#recommend">精选片单</a>
+      <a href="#features">平台特色</a>
+      <a href="#ranking">热播榜单</a>
+      <a href="#news">影视资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow" style="color:#cfe3ff">MOVIE &amp; SERIES HUB</p>
+        <h1 id="heroTitle">飘花电影网官网：高清电影在线播放与影视资源推荐</h1>
+        <p>飘花电影网官网为影迷整理每日更新的高清电影在线播放片单，覆盖剧情新片、经典重映、热门剧集与纪录片。我们坚持清爽的播放界面、清晰的分类导航和稳定的移动端体验，让你在手机上也能快速找到想看的内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#recommend">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#ranking">查看热播榜单</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12,000+</b><span>收录影片条目</span></div>
+          <div class="stat"><b>48</b><span>细分类型标签</span></div>
+          <div class="stat"><b>每日</b><span>片单持续更新</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="飘花电影网官网影视片单首页配图，影院银幕与观众席光影" width="900" height="560" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <section id="recommend" aria-labelledby="recTitle">
+    <div class="wrap">
+      <p class="eyebrow">CURATED LISTS</p>
+      <h2 id="recTitle">飘花电影网官网精选片单</h2>
+      <p class="section-lead">下面的片单由站内编辑按类型与热度整理，支持按关键词即时筛选。输入片名、导演或类型标签，页面会立刻给出匹配结果；如果没有命中，也会给出清晰提示，帮助你快速调整搜索词。</p>
+
+      <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.4rem;align-items:center">
+        <label for="searchBox" style="font-weight:700;font-size:.92rem">筛选片单：</label>
+        <input class="filter-input" id="searchBox" type="search" placeholder="输入片名或类型，如 犯罪" aria-describedby="searchHint">
+        <select class="select" id="tagSelect" aria-label="按类型标签筛选">
+          <option value="all">全部类型</option>
+          <option value="剧情">剧情</option>
+          <option value="悬疑">悬疑</option>
+          <option value="科幻">科幻</option>
+          <option value="纪录">纪录片</option>
+          <option value="动画">动画</option>
+          <option value="犯罪">犯罪</option>
+        </select>
+        <span id="searchHint" style="font-size:.86rem;color:var(--ink-soft)">共 6 部入选</span>
+      </div>
+
+      <div class="grid grid-3" id="movieGrid">
+        <article class="card" data-tags="剧情 犯罪" data-title="长夜灯火">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="长夜灯火电影海报配图：深夜城市街道上的暖色灯光" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>长夜灯火</h3>
+            <p>一部聚焦小城夜归人的现实主义剧情片，用克制镜头讲述普通人之间的相互照应，被影迷称为今年最温暖的城市寓言。</p>
+            <div class="tags"><span class="tag">剧情</span><span class="tag">犯罪</span><span class="tag">高分片单</span></div>
+            <div class="card-meta"><span>2026 · 片长 118 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="128">👍 有用 128</button>
+              <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑" data-title="雾中回声">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=700&q=70" alt="雾中回声悬疑电影配图：被浓雾笼罩的山间公路" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>雾中回声</h3>
+            <p>改编自同名小说，围绕一桩旧案展开，双时间线叙事层层推进，观众在每一个细节里拼出被隐藏的真相。</p>
+            <div class="tags"><span class="tag">悬疑</span><span class="tag">双线叙事</span></div>
+            <div class="card-meta"><span>2026 · 片长 132 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="96">👍 有用 96</button>
+              <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="科幻" data-title="星港以北">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="星港以北科幻片配图：星空下的未来城市剪影" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>星港以北</h3>
+            <p>以深空港口为背景的硬科幻作品，讨论人类在资源受限时代的迁徙选择，视觉设计获得多个影评人协会提名。</p>
+            <div class="tags"><span class="tag">科幻</span><span class="tag">硬科幻</span></div>
+            <div class="card-meta"><span>2025 · 片长 141 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="143">👍 有用 143</button>
+              <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录" data-title="山海之间">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=70" alt="山海之间纪录片配图：海岸线与渔船的清晨画面" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>山海之间</h3>
+            <p>跟拍福建沿海三户渔民一年的纪录片，记录潮汐、季节与家庭之间的变化，配乐采用现场采集的海洋声音。</p>
+            <div class="tags"><span class="tag">纪录</span><span class="tag">自然影像</span></div>
+            <div class="card-meta"><span>2025 · 片长 96 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="77">👍 有用 77</button>
+              <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="动画" data-title="纸风筝旅行">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=700&q=70" alt="纸风筝旅行动画片配图：彩色漫画分镜手绘画面" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>纸风筝旅行</h3>
+            <p>手绘风格动画长片，讲述一只纸风筝穿过四季寻找主人的旅程，适合全家一起观看，色彩与音乐都很治愈。</p>
+            <div class="tags"><span class="tag">动画</span><span class="tag">合家欢</span></div>
+            <div class="card-meta"><span>2026 · 片长 88 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="112">👍 有用 112</button>
+              <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="剧情" data-title="南方来信">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="南方来信剧情片配图：老式放映机与胶片盒" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>南方来信</h3>
+            <p>以两代人的信件往来为线索的家族故事，在方言与旧照片之间还原一座小城的变迁，情感表达细腻克制。</p>
+            <div class="tags"><span class="tag">剧情</span><span class="tag">家庭</span></div>
+            <div class="card-meta"><span>2025 · 片长 109 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="64">👍 有用 64</button>
+              <button class="mini-btn fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" style="display:none;margin-top:1.2rem;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:12px;padding:1rem">没有找到匹配的片目，请尝试“剧情”“悬疑”等更短的关键词，或切换类型标签。</p>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="featTitle">
+    <div class="wrap">
+      <p class="eyebrow">WHY US</p>
+      <h2 id="featTitle">飘花电影网官网的平台特色</h2>
+      <p class="section-lead">我们理解影迷最关心的其实是三件事：找得到、看得顺、信息准。围绕这三点，飘花电影网官网在页面结构、播放体验和内容质量上做了持续打磨。</p>
+      <div class="feature-list">
+        <article class="feature">
+          <h3>检索清晰，分类细致</h3>
+          <p>影片按类型、年份、地区与热度多维标注，站内搜索支持片名与标签双重匹配，减少无效点击，让找片过程更接近自然语言习惯。</p>
+        </article>
+        <article class="feature">
+          <h3>移动端优先的播放页</h3>
+          <p>播放区域采用流式布局与弹性图片，手机竖屏、平板横屏与桌面宽屏都能自动适配，控制条位置和字号随屏宽缩放，避免误触。</p>
+        </article>
+        <article class="feature">
+          <h3>片单持续更新</h3>
+          <p>编辑团队每日整理新上条目与经典回顾，榜单每周校准一次，热门与口碑两条线索并行，兼顾追新需求与深度观影需求。</p>
+        </article>
+        <article class="feature">
+          <h3>影迷点评与讨论</h3>
+          <p>每部影片都保留评论区与短评入口，鼓励观众记录观后感受，社区内强调观点表达和个人体验，反对无意义的争吵与刷屏。</p>
+        </article>
+        <article class="feature">
+          <h3>信息透明可核对</h3>
+          <p>片长、年份、类型与主创信息集中在条目页展示，来源统一，避免影迷在不同页面看到相互矛盾的基础资料。</p>
+        </article>
+        <article class="feature">
+          <h3>轻量页面，加载更快</h3>
+          <p>减少脚本依赖、控制图片体积、延迟加载非首屏内容，让移动网络下的打开速度更快，页面操作保持流畅反馈。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="ranking" aria-labelledby="rankTitle">
+    <div class="wrap">
+      <p class="eyebrow">TRENDING</p>
+      <h2 id="rankTitle">飘花电影网官网热播榜单</h2>
+      <p class="section-lead">榜单综合站内浏览、收藏与短评活跃度生成，仅作为观影参考，不代表绝对评价。每条目右侧展示了上榜原因，方便你按兴趣挑选。</p>
+      <ol class="rank-list">
+        <li>
+          <span class="rank-num">1</span>
+          <div class="rank-info"><strong>长夜灯火</strong><span>上榜原因：现实主义题材，短评数量本周增长最快，都市观众共鸣度高。</span></div>
+        </li>
+        <li>
+          <span class="rank-num">2</span>
+          <div class="rank-info"><strong>星港以北</strong><span>上榜原因：视觉设计与音效讨论热烈，科幻爱好者收藏率领先。</span></div>
+        </li>
+        <li>
+          <span class="rank-num">3</span>
+          <div class="rank-info"><strong>雾中回声</strong><span>上榜原因：悬疑线索解析类文章带动二次观看，弹幕讨论密度高。</span></div>
+        </li>
+        <li>
+          <span class="rank-num">4</span>
+          <div class="rank-info"><strong>纸风筝旅行</strong><span>上榜原因：家庭观众推荐比例高，周末时段回访率高。</span></div>
+        </li>
+        <li>
+          <span class="rank-num">5</span>
+          <div class="rank-info"><strong>山海之间</strong><span>上榜原因：纪录片专栏推送后，自然影像类目流量明显上升。</span></div>
+        </li>
+        <li>
+          <span class="rank-num">6</span>
+          <div class="rank-info"><strong>南方来信</strong><span>上榜原因：代际情感议题引发长评，收藏后回看比例稳定。</span></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <p class="eyebrow">EDITORIAL</p>
+      <h2 id="newsTitle">影视资讯与观影解析</h2>
+      <p class="section-lead">从片单评选到幕后制作，飘花电影网官网的编辑栏目关注近期值得讨论的影视动态，帮助你更全面地理解一部作品，也为选择下一部要看的电影提供依据。</p>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1586899028174-e7098604235b?auto=format&fit=crop&w=700&q=70" alt="影视资讯配图：堆叠的电影胶片卷与金属盒" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>年度口碑片单观察</h3>
+            <p>今年口碑与票房出现明显分化，中小成本作品靠真实感取胜。我们整理了十部讨论度稳定的影片，并分析它们共同的叙事手法。</p>
+            <div class="tags"><span class="tag">片单解析</span><span class="tag">2026</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1535016120720-40c646be5580?auto=format&fit=crop&w=700&q=70" alt="影视资讯配图：暗色影厅中亮起的银幕与座位" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>院线与线上同步发行的变化</h3>
+            <p>发行周期缩短让观众选择更自由，也让影片的宣传节奏发生变化。本文梳理近一年同步发行的典型案例与观众反馈。</p>
+            <div class="tags"><span class="tag">行业观察</span><span class="tag">发行</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="影视资讯配图：夜间城市灯光与电影海报墙" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>悬疑片的线索设计方法</h3>
+            <p>好的悬疑作品让观众在复盘时仍能获得新发现。我们从信息埋设、误导节奏与结局回收三个角度拆解常见技巧。</p>
+            <div class="tags"><span class="tag">悬疑</span><span class="tag">影评</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <p class="eyebrow">FAQ</p>
+      <h2 id="faqTitle">常见问题</h2>
+      <div class="faq">
+        <details>
+          <summary>飘花电影网官网主要提供哪些内容？</summary>
+          <p>站点围绕影片条目、精选片单、热播榜单与影视资讯四类内容组织页面。你可以按类型标签浏览，也可以通过站内搜索快速定位具体片目，找到后还能查看片长、年份、类型等基础信息。</p>
+        </details>
+        <details>
+          <summary>在手机上访问会不会不方便？</summary>
+          <p>页面按移动端优先原则设计，使用响应式栅格与百分比单位，图片设置最大宽度以避免溢出。导航在小屏下折叠为菜单按钮，播放区域与卡片会随屏幕宽度调整，横竖屏切换时布局保持稳定。</p>
+        </details>
+        <details>
+          <summary>榜单和片单多久更新一次？</summary>
+          <p>精选片单按周更新，热播榜单依据浏览、收藏与短评活跃度每周校准。遇到重要新片上线或专题策划时，会额外增加临时更新，确保推荐内容与近期讨论热点保持一致。</p>
+        </details>
+        <details>
+          <summary>如何收藏或标记喜欢的影片？</summary>
+          <p>在精选片单卡片上点击“收藏”即可切换状态，按钮会实时显示已收藏样式。喜欢程度可以点击“有用”按钮累计，数字会即时变化，方便你回看时辨认曾经标记过的片目。</p>
+        </details>
+        <details>
+          <summary>页面加载慢怎么办？</summary>
+          <p>站点采用延迟加载非首屏图片与轻量脚本策略。若仍感觉缓慢，可以尝试更换网络环境或清除浏览器缓存；在移动网络下建议使用稳定连接，以获得更顺畅的浏览与播放体验。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>获取每周片单推送</h2>
+          <p>留下常用邮箱，我们会在每周五发送一份精选片单与热播榜单摘要，包含编辑短评与观影提示，随时可以取消订阅。</p>
+        </div>
+        <form class="band-form" id="subForm">
+          <label for="emailInput" style="position:absolute;left:-999px">邮箱</label>
+          <input id="emailInput" type="email" placeholder="你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅片单</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>飘花电影网官网</h3>
+        <p>飘花电影网官网是面向影迷的影视资源推荐与高清电影在线播放索引站，聚合片单、榜单、资讯与社区讨论，致力于提供清晰、稳定、移动端友好的观影信息体验。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#recommend">精选片单</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#ranking">热播榜单</a></li>
+          <li><a href="#news">影视资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li>剧情与现实主义题材</li>
+          <li>悬疑推理与案件解析</li>
+          <li>科幻与未来想象</li>
+          <li>纪录片与自然影像</li>
+          <li>动画与合家欢</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 飘花电影网官网 · 影视资源推荐平台</span>
+      <span>本站内容为信息索引与影迷讨论，版权归原权利方所有</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"飘花电影网官网",
+  "url":"https://www.piaohuamovie.example/",
+  "description":"飘花电影网官网提供高清电影在线播放、影视资源推荐与片单解析，覆盖热门新片、剧集榜单和影迷社区。",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.piaohuamovie.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"飘花电影网官网",
+  "url":"https://www.piaohuamovie.example/",
+  "logo":"https://www.piaohuamovie.example/logo.png",
+  "sameAs":["https://www.piaohuamovie.example/about"]
+}
+</script>
+
+<script>
+(function(){
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var grid=document.getElementById('movieGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchBox=document.getElementById('searchBox');
+  var tagSelect=document.getElementById('tagSelect');
+  var noResult=document.getElementById('noResult');
+  var hint=document.getElementById('searchHint');
+
+  function applyFilter(){
+    var kw=searchBox.value.trim().toLowerCase();
+    var tag=tagSelect.value;
+    var shown=0;
+    cards.forEach(function(card){
+      var title=(card.dataset.title||'').toLowerCase();
+      var tags=card.dataset.tags||'';
+      var matchKw=!kw||title.indexOf(kw)>-1||tags.toLowerCase().indexOf(kw)>-1;
+      var matchTag=tag==='all'||tags.indexOf(tag)>-1;
+      var ok=matchKw&&matchTag;
+      card.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    noResult.style.display=shown?'none':'block';
+    hint.textContent='共 '+shown+' 部入选';
+  }
+  searchBox.addEventListener('input',applyFilter);
+  tagSelect.addEventListener('change',applyFilter);
+
+  grid.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like');
+    if(likeBtn){
+      var n=parseInt(likeBtn.dataset.count,10)||0;
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        n-=1;
+        likeBtn.textContent='👍 有用 '+n;
+      }else{
+        likeBtn.classList.add('liked');
+        n+=1;
+        likeBtn.textContent='👍 已赞 '+n;
+        showToast('已标记为有用，感谢你的反馈');
+      }
+      likeBtn.dataset.count=n;
+      return;
+    }
+    var favBtn=e.target.closest('.fav');
+    if(favBtn){
+      var pressed=favBtn.getAttribute('aria-pressed')==='true';
+      favBtn.setAttribute('aria-pressed',pressed?'false':'true');
+      favBtn.textContent=pressed?'☆ 收藏':'★ 已收藏';
+      showToast(pressed?'已取消收藏':'已加入收藏列表');
+    }
+  });
+
+  var subForm=document.getElementById('subForm');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('emailInput');
+    if(!email.value){
+      showToast('请先填写邮箱地址');
+      return;
+    }
+    showToast('订阅成功，我们将在每周五发送片单');
+    subForm.reset();
+  });
+
+  var toTop=document.getElementById('toTop');
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  });
+})();
+</script>
+</body>
+  </html>
